@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,32 +7,119 @@
   <meta name="description" content="A piezoelectric microgripper for semiconductor microassembly, with embedded electronics, strain sensing, machine vision, and Meca500 integration.">
   <title>Robotic End Effector | Khushi Patel</title>
   <link rel="stylesheet" href="../style.css">
+
   <style>
-    /* Project-specific styles; the rest of the page uses the site's shared stylesheet. */
-    .ree-figure { margin: 28px 0 32px; }
-    .ree-figure .project-img { height: auto; min-height: 0; padding: 0; margin: 0; background: #fff; }
-    .ree-figure .project-img img { display: block; width: 100%; height: auto; max-height: none; object-fit: contain; }
-    .ree-figure figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); line-height: 1.5; }
-    .ree-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 22px 0 30px; gap: 12px; }
-    .ree-metric { background: var(--accent-bg, #fff5fa); border: 1px solid var(--line); padding: 18px; border-radius: 6px; }
-    .ree-metric strong { display: block; color: var(--ink); font-size: clamp(24px, 4vw, 32px); line-height: 1.15; }
-    .ree-metric span { display: block; color: var(--muted); font-size: 13px; margin-top: 7px; }
-    .ree-skills { color: var(--muted); font-size: 14px; }
-    .ree-results { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 14px; }
-    .ree-results th, .ree-results td { padding: 11px 8px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
-    .ree-results th { color: var(--ink); font-weight: 600; }
-    .ree-results td:first-child { font-weight: 500; }
+    .ree-figure {
+      margin: 28px 0 32px;
+    }
+
+    .ree-figure .project-img {
+      height: auto;
+      min-height: 0;
+      padding: 0;
+      margin: 0;
+      background: #fff;
+    }
+
+    .ree-figure .project-img img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: contain;
+    }
+
+    .ree-figure figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .ree-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 22px 0 30px;
+      gap: 12px;
+    }
+
+    .ree-metric {
+      background: var(--accent-bg, #fff5fa);
+      border: 1px solid var(--line);
+      padding: 18px;
+      border-radius: 6px;
+    }
+
+    .ree-metric strong {
+      display: block;
+      color: var(--ink);
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.15;
+    }
+
+    .ree-metric span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 7px;
+    }
+
+    .ree-skills {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .ree-results {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0 30px;
+      font-size: 14px;
+    }
+
+    .ree-results th,
+    .ree-results td {
+      padding: 11px 8px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    .ree-results th {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .ree-results td:first-child {
+      font-weight: 500;
+    }
+
     @media (max-width: 540px) {
-      .ree-metrics { grid-template-columns: 1fr; gap: 8px; }
-      .ree-metric { padding: 14px; }
-      .ree-results { font-size: 13px; }
+      .ree-metrics {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .ree-metric {
+        padding: 14px;
+      }
+
+      .ree-results {
+        font-size: 13px;
+      }
     }
   </style>
 </head>
+
 <body>
+
+<!-- Navigation -->
+
 <nav class="site-nav">
   <div class="nav-inner">
-    <a href="../index.html"><img src="../assets/avatar.png" alt="Khushi Patel" class="nav-avatar"></a>
+    <a href="../index.html">
+      <img src="../assets/avatar.png" alt="Khushi Patel" class="nav-avatar">
+    </a>
+
     <div class="nav-links">
       <a href="../about.html">About</a>
       <a href="../resume.html">Resume</a>
@@ -42,122 +130,609 @@
 
 <main>
   <div class="wrap">
+
     <a href="../projects.html" class="back-link">← Projects</a>
 
     <h1>Micro-Precision Robotic End Effector</h1>
-    <p class="project-meta">August 2026 – December 2026 · ME 470: Senior Design</p>
+
+    <p class="project-meta">
+      August 2026 – December 2026 · ME 470: Senior Design
+    </p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/assembly.png" alt="CAD assembly and physical microgripper mounted on the Meca500 robot"></div>
-      <figcaption>Final assembly in CAD and the fabricated prototype integrated with the Meca500 robotic arm.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/assembly.png" 
+             alt="CAD assembly and physical microgripper mounted on the Meca500 robot">
+      </div>
+      <figcaption>
+        Final assembly in CAD and the fabricated prototype integrated with the Meca500 robotic arm.
+      </figcaption>
     </figure>
 
-    <p>A piezoelectrically actuated robotic microgripper with interchangeable fingertips, developed to pick up, transfer, and precisely place delicate semiconductor microchips into narrow fixtures.</p>
-    <p class="ree-skills">Embedded Systems · Robotics · Python · OpenCV · C++ / Arduino · Digital Signal Processing · Circuit Design · Systems Integration</p>
+    <p>
+      A piezoelectrically actuated robotic microgripper with interchangeable 
+      fingertips, developed to pick up, transfer, and precisely place delicate 
+      semiconductor microchips into narrow fixtures.
+    </p>
+
+    <p class="ree-skills">
+      Embedded Systems · Robotics · Python · OpenCV · C++ / Arduino · 
+      Digital Signal Processing · Circuit Design · Systems Integration
+    </p>
+
+    <!-- Key Project Results -->
 
     <div class="ree-metrics" aria-label="Key project results">
-      <div class="ree-metric"><strong>96.67%</strong><span>Successful placements (29/30)</span></div>
-      <div class="ree-metric"><strong>390 &micro;m</strong><span>Measured total jaw travel</span></div>
-      <div class="ree-metric"><strong>525 &micro;m</strong><span>Target microchip thickness</span></div>
+
+      <div class="ree-metric">
+        <strong>96.67%</strong>
+        <span>Successful placements (29/30)</span>
+      </div>
+
+      <div class="ree-metric">
+        <strong>390 &micro;m</strong>
+        <span>Measured total jaw travel</span>
+      </div>
+
+      <div class="ree-metric">
+        <strong>525 &micro;m</strong>
+        <span>Target microchip thickness</span>
+      </div>
+
     </div>
 
+    <!-- Project Overview -->
+
     <h2>Project Overview</h2>
-    <p>For ME 470: Senior Design, my team worked with the Center of Networked Intelligent Components and Environments at the University of Illinois Urbana-Champaign to develop a micro-precision robotic end effector for the Meca500 robot. Our objective was to manipulate a 525 &micro;m-thick silicon MEMS chip and insert it into a 725 &micro;m-wide slot without dropping or visibly damaging the chip.</p>
-    <p>The challenge involved combining a compact compliant mechanism, precision actuation, sensing, and robotic integration while accounting for the narrow insertion clearance and fragile material.</p>
+
+    <p>
+      For ME 470: Senior Design, my team worked with the Center of Networked 
+      Intelligent Components and Environments at the University of Illinois 
+      Urbana-Champaign to develop a micro-precision robotic end effector 
+      for the Meca500 robot. Our objective was to manipulate a 525 &micro;m-thick 
+      silicon MEMS chip and insert it into a 725 &micro;m-wide slot without 
+      dropping or visibly damaging the chip.
+    </p>
+
+    <p>
+      The challenge involved combining a compact compliant mechanism, 
+      precision actuation, sensing, and robotic integration while accounting 
+      for the narrow insertion clearance and fragile material. At this scale, 
+      the 200 &micro;m total clearance between the chip and receiving slot 
+      makes small positioning and orientation errors significant. The end 
+      effector was also intended to be modular so it could be adapted to 
+      other microassembly applications without replacing the entire mechanism.
+    </p>
+
+    <!-- Design Requirements -->
 
     <h2>Design Requirements</h2>
+
     <ul class="plain">
       <li>Achieve at least 90% success over 30 consecutive manipulation trials.</li>
-      <li>Provide sufficient opening for chip pickup and release, while maintaining a closed gap smaller than the chip thickness.</li>
+
+      <li>Provide sufficient opening for chip pickup and release, while 
+        maintaining a closed gap smaller than the chip thickness.</li>
+
       <li>Integrate with the Meca500 robotic arm and support interchangeable fingertips.</li>
+
       <li>Investigate strain-based displacement feedback and camera-based alignment.</li>
+
       <li>Remain within the $1,500 project budget.</li>
     </ul>
 
+    <figure class="ree-figure">
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/fixtures.png"
+             alt="CAD model of the robot and test fixtures alongside a silicon chip"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Robot and fixture layout for transferring a delicate chip between two fixed locations.
+      </figcaption>
+    </figure>
+
+    <!-- Concept Generation -->
+
+    <h2>Concept Generation and Selection</h2>
+
+    <p>
+      Our team evaluated piezoelectric, electromagnetic, and micro-servo 
+      actuation through a weighted decision matrix, prioritizing precision 
+      and reliability while considering size, cost, manufacturability, 
+      response speed, and control complexity. Piezoelectric actuation was 
+      selected because of its small size, precise displacement, and fast response.
+    </p>
+
+    <p>
+      We also compared three-jaw, bridge-amplified, and lever-amplified 
+      compliant mechanisms. While the three-jaw concept offered multiple 
+      contact points, it was more difficult to manufacture and had lower 
+      expected displacement amplification. The two-stage lever mechanism 
+      was selected for its compact geometry, manufacturing feasibility, 
+      and ability to amplify the small actuator stroke.
+    </p>
+
+    <!-- Mechanical Design -->
+
     <h2>Mechanical Design</h2>
-    <p>Our team selected a normally closed, two-stage lever-amplified compliant microgripper, manufactured from 6061-T6 aluminum using wire EDM. A piezoelectric stack with a nominal 25 &micro;m stroke elastically opens the jaws through flexure hinges. Removing voltage closes the jaws, allowing the chip to remain secured during transfer without continuous actuator excitation.</p>
-    <p>The interchangeable fingertips combine 3D-printed TPU attachments with patterned SU-8 contact surfaces on silicon substrates. This allows the contact geometry to be adapted for different microscale components.</p>
+
+    <p>
+      The final design incorporates a normally closed, two-stage 
+      lever-amplified compliant microgripper manufactured from 6061-T6 
+      aluminum. A 5 × 5 × 23 mm piezoelectric stack with a nominal 
+      25 &micro;m stroke is positioned within the lower region of the gripper. 
+      Its expansion causes two lever stages to rotate about compliant flexure 
+      hinges, amplifying motion at the jaws without conventional pin joints. 
+      Removing voltage allows the flexures to return elastically, securing 
+      the chip during transfer without continuous actuator excitation.
+    </p>
+
+    <p>
+      Using the lever-arm geometry, an ideal analytical model predicted 
+      approximately 17× displacement amplification for the reference 
+      mechanism, equivalent to roughly 425 &micro;m of total jaw travel. 
+      The ideal model neglects hinge stiffness and deformation of the links, 
+      so computational analysis was needed to refine the geometry and 
+      evaluate its structural performance.
+    </p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/microgripper.png" alt="Top view of the machined aluminum microgripper, piezoelectric actuator enclosure, and detachable fingertip attachments" loading="lazy"></div>
-      <figcaption>Machined compliant gripper with piezoelectric actuator, support cage, and interchangeable tips.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/microgripper.png"
+             alt="Machined aluminum microgripper and piezoelectric actuator"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Machined compliant gripper with piezoelectric actuator, support cage, 
+        and interchangeable tips.
+      </figcaption>
     </figure>
 
+    <!-- Finite Element Analysis -->
+
+    <h2>Finite Element Analysis and Design Optimization</h2>
+
+    <p>
+      Our team used finite element analysis to refine the compliant mechanism 
+      by modifying the lever-arm lengths and reducing flexure-hinge thickness. 
+      Longer lever arms increased theoretical amplification, while thinner 
+      hinges reduced rotational stiffness. These modifications required a 
+      balance between achieving sufficient jaw travel and maintaining 
+      structural integrity.
+    </p>
+
+    <p>
+      For a prescribed 25 &micro;m actuator displacement, the mid-semester 
+      model predicted 272 &micro;m of total jaw travel. The optimized model 
+      increased this to 314 &micro;m, representing a 15.4% improvement in 
+      simulated displacement amplification. The final model predicted a 
+      maximum von Mises stress of 189 MPa and an approximate factor of 
+      safety of 1.5 based on the assumed material yield strength.
+    </p>
+
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/fea.png" alt="Finite element displacement and von Mises stress plots of the compliant mechanism" loading="lazy"></div>
-      <figcaption>Team finite element analysis of jaw displacement and von Mises stress. The final model predicted 314 &micro;m of total jaw travel.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/fea.png"
+             alt="Finite element displacement and von Mises stress plots"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Final displacement and von Mises stress results: 
+        157 &micro;m displacement per jaw and 189 MPa maximum equivalent stress.
+      </figcaption>
     </figure>
+
+    <h3>Gripping Force and Fatigue Analysis</h3>
+
+    <p>
+      With the final unloaded jaw gap of 490 &micro;m and chip thickness of 
+      525 &micro;m, the design creates 35 &micro;m of total interference. 
+      A simplified FEA contact model estimated a reaction force of approximately 
+      0.101 N per jaw and average contact stress of 3.37 kPa for an assumed 
+      30 mm² contact area. The actual force was not independently measured, 
+      and deformation of the compliant fingertips can reduce it relative to 
+      the rigid-contact estimate.
+    </p>
+
+    <p>
+      Since the end effector relies on repeated elastic bending, the team 
+      also performed a preliminary stress-life fatigue assessment of the 
+      aluminum flexures. Under the assumed loading conditions, the estimated 
+      life was approximately 600,000 actuation cycles. This is a preliminary 
+      prediction, not an experimentally validated lifetime, and does not 
+      account for actuator preload or residual stresses.
+    </p>
+
+    <!-- Interchangeable Fingertips -->
+
+    <h2>Interchangeable Fingertip Design</h2>
+
+    <p>
+      The fingertips were designed as replaceable assemblies that allow a 
+      single gripper mechanism to handle different component geometries and 
+      thicknesses. The initial design considered ceramic and ruby contact 
+      surfaces, but the cost and manufacturing difficulty of producing custom 
+      ceramic geometries led the team to investigate an alternative. 
+      Fabricating patterned SU-8 contacts on silicon substrates offered 
+      greater geometric flexibility at an estimated lower development cost.
+    </p>
+
+    <p>
+      Both PLA and TPU were evaluated for the printed attachments. TPU was 
+      chosen because its compliance can accommodate small dimensional 
+      variations and cushion fragile components. The final assembly consists 
+      of a 3D-printed TPU attachment bonded to a silicon substrate with an 
+      approximately 200 &micro;m SU-8 contact layer. Modifying the attachment 
+      thickness adjusts the unloaded jaw gap without redesigning the aluminum body.
+    </p>
+
+    <figure class="ree-figure">
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/fingertip-cad.png"
+             alt="CAD model of the interchangeable fingertip assembly"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Modular fingertip assembly illustrating the printed attachment 
+        and patterned contact material.
+      </figcaption>
+    </figure>
+
+    <h3>Cleanroom Fabrication and Material Selection</h3>
+
+    <p>
+      The contact pads were fabricated on a 525 &micro;m-thick silicon wafer 
+      using an SU-8 photolithography process. A custom photomask defined the 
+      nominal 10.36 × 6.25 mm contact geometry. The fabrication process included 
+      spin-coating, UV exposure, development, and mechanical dicing before 
+      bonding the finished contacts to the TPU attachments. Repeatable contact 
+      thickness and tip parallelism remain important considerations because 
+      small dimensional variations affect the final gap and gripping force.
+    </p>
+
+    <figure class="ree-figure">
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/photomask.png"
+             alt="Photomask design for the SU-8 contact pads"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Photomask geometry used in the cleanroom fabrication of the 
+        interchangeable contact pads.
+      </figcaption>
+    </figure>
+
+    <!-- Manufacturing -->
+
+    <h2>Manufacturing and Mechanical Assembly</h2>
+
+    <p>
+      Before final manufacturing, 3D-printed prototypes were used to evaluate 
+      the mechanism geometry and mounting fit. The team selected wire electrical 
+      discharge machining (wire EDM) for the complex flexure geometry and 
+      machined the final gripper from 6061-T6 aluminum. Milling was used to 
+      machine attachment slots along the jaws.
+    </p>
+
+    <p>
+      The piezoelectric stack was installed within a support cage that 
+      maintained actuator contact with the compliant body and attached the 
+      end effector to the Meca500 flange. The actuator seat was approximately 
+      100 &micro;m shorter than the stack, introducing compressive preload 
+      to reduce clearance and motion loss. This also caused an initial opening 
+      of the jaws, which was accommodated by adjusting fingertip thickness. 
+      Separate camera and electronics mounts provided modular access for 
+      assembly, maintenance, and subsystem testing.
+    </p>
+
+    <!-- Individual Contributions -->
 
     <h2>My Contributions</h2>
-    <p>My work focused on the electrical and software subsystems of the microgripper, including embedded actuator control, strain-gauge sensing, camera-based alignment, and integration with the Meca500 robot.</p>
+
+    <p>
+      My work focused on the electrical and software subsystems of the 
+      microgripper, including embedded actuator control, strain-gauge 
+      sensing, camera-based alignment, and integration with the Meca500 robot.
+    </p>
 
     <h3>Piezoelectric Actuation and Robot Integration</h3>
-    <p>I worked on the electronic control architecture using an ESP32-S3, MCP4728 digital-to-analog converter, and PDu100B voltage amplifier to drive the piezoelectric stack. The system used TCP communication to coordinate OPEN and CLOSE commands with the robot's programmed pick-and-place sequence. During testing, we adjusted the nominal voltage command to achieve approximately 75 V at the actuator terminals without exceeding its rated operating voltage.</p>
+
+    <p>
+      I worked on the electronic control architecture using an ESP32-S3, 
+      MCP4728 digital-to-analog converter, and PDu100B voltage amplifier 
+      to drive the piezoelectric stack. The system used TCP communication 
+      to coordinate OPEN and CLOSE commands with the robot's programmed 
+      pick-and-place sequence. During testing, we adjusted the nominal voltage 
+      command to achieve approximately 75 V at the actuator terminals without 
+      exceeding its rated operating voltage.
+    </p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/actuation.png" alt="Electrical architecture for controlling the piezoelectric actuator through the microcontroller, DAC, and voltage amplifier" loading="lazy"></div>
-      <figcaption>Embedded actuator-drive architecture used to coordinate microgripper operation with robot movement.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/actuation.png"
+             alt="Piezoelectric actuator electrical architecture"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Embedded actuator-drive architecture used to coordinate microgripper 
+        operation with robot movement.
+      </figcaption>
     </figure>
 
     <h3>Strain-Gauge Sensing and Signal Processing</h3>
-    <p>I developed a quarter-bridge Wheatstone circuit using a 350 &Omega; strain gauge, precision resistors, and a NAU7802 24-bit ADC to measure deformation near the compliant mechanism's flexures. The microcontroller firmware performed baseline correction, conversion to microstrain, sample averaging, and exponential moving average filtering.</p>
-    <p>During manual deformation testing, the circuit detected approximately 240 &micro;&epsilon;. I investigated the trade-off between noise suppression and response time by comparing acquisition and filter parameters, then developed a preliminary strain-to-displacement characterization for future closed-loop control. The calibration still requires independent displacement measurements under piezoelectric actuation.</p>
+
+    <p>
+      I developed a quarter-bridge Wheatstone circuit using a 350 &Omega; 
+      strain gauge, precision resistors, and a NAU7802 24-bit ADC to measure 
+      deformation near the compliant mechanism's flexures. The microcontroller 
+      firmware performed baseline correction, conversion to microstrain, 
+      sample averaging, and exponential moving average filtering.
+    </p>
+
+    <p>
+      During manual deformation testing, the circuit detected approximately 
+      240 &micro;&epsilon;. I investigated the trade-off between noise 
+      suppression and response time by comparing acquisition and filter 
+      parameters, then developed a preliminary strain-to-displacement 
+      characterization for future closed-loop control. The calibration 
+      still requires independent displacement measurements under piezoelectric 
+      actuation.
+    </p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/strain-gauge.png" alt="FEA strain distribution and the strain gauge bonded to the fabricated aluminum microgripper" loading="lazy"></div>
-      <figcaption>High-strain region identified through FEA and the corresponding strain-gauge placement on the fabricated prototype.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/strain-gauge.png"
+             alt="FEA strain distribution and installed strain gauge"
+             loading="lazy">
+      </div>
+      <figcaption>
+        High-strain region identified through FEA and the corresponding 
+        strain-gauge placement on the fabricated prototype.
+      </figcaption>
     </figure>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/strain-response.png" alt="Plot comparing approximate unfiltered and reconstructed filtered strain response during manual gripper deformation" loading="lazy"></div>
-      <figcaption>Manual deformation test: approximate unfiltered strain and reconstructed exponential moving average, as documented in the final report.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/strain-response.png"
+             alt="Unfiltered and filtered strain measurements"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Manual deformation test: approximate unfiltered strain and 
+        reconstructed exponential moving average, as documented in the 
+        final report.
+      </figcaption>
     </figure>
 
     <h3>Computer Vision and Alignment</h3>
-    <p>I developed a local vision system using the XIAO ESP32-S3 Sense camera and Python/OpenCV. The camera streamed images wirelessly to a PC, where image processing identified the receiving slot and estimated its horizontal and vertical offsets. I also investigated pixel-to-robot coordinate calibration to translate image displacement into physical correction commands.</p>
-    <p>Preliminary testing demonstrated slot detection and offset estimation. Because the fixed fixtures and programmed robot positions provided sufficient alignment for the final demonstration, active camera-based correction was not used in the final trials.</p>
+
+    <p>
+      I developed a local vision system using the XIAO ESP32-S3 Sense camera 
+      and Python/OpenCV. The camera streamed images wirelessly to a PC, 
+      where image processing identified the receiving slot and estimated 
+      its horizontal and vertical offsets. I also investigated pixel-to-robot 
+      coordinate calibration to translate image displacement into physical 
+      correction commands.
+    </p>
+
+    <p>
+      Preliminary testing demonstrated slot detection and offset estimation. 
+      Because the fixed fixtures and programmed robot positions provided 
+      sufficient alignment for the final demonstration, active camera-based 
+      correction was not used in the final trials.
+    </p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/vision.png" alt="Mounted camera and OpenCV camera view with the receiving slot identified by a green bounding box" loading="lazy"></div>
-      <figcaption>Preliminary slot detection using the mounted camera and OpenCV processing.</figcaption>
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/vision.png"
+             alt="Camera-based receiving slot detection using OpenCV"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Preliminary slot detection using the mounted camera and OpenCV processing.
+      </figcaption>
     </figure>
 
+    <!-- Integrated System -->
+
+    <h2>Integrated Pick-and-Place System</h2>
+
+    <p>
+      The final prototype used coordinated robotic motion and binary gripper 
+      actuation to transfer the chip between fixtures. The Meca500 handled 
+      approach, transfer, and insertion using programmed positions, while 
+      the microcontroller controlled jaw opening and closing independently. 
+      The normally closed mechanism held the chip during movement without 
+      continuous piezoelectric excitation.
+    </p>
+
+    <ol>
+      <li>Approach the pickup fixture and open the gripper.</li>
+
+      <li>Move into position and close the jaws around the chip.</li>
+
+      <li>Retract and transfer the chip to the receiving fixture.</li>
+
+      <li>Align using the programmed insertion pose and descend at reduced speed.</li>
+
+      <li>Release the chip into the slot by opening the jaws.</li>
+
+      <li>Withdraw the end effector and return to its home position.</li>
+    </ol>
+
+    <!-- Testing and Results -->
+
     <h2>Testing and Results</h2>
-    <p>The final prototype completed 29 out of 30 chip transfers successfully, exceeding the 90% target by 6.67 percentage points. The measured jaw travel was 390 &micro;m, versus 314 &micro;m predicted through FEA, corresponding to an apparent 15.6× displacement amplification relative to the nominal piezoelectric stack stroke.</p>
+
+    <h3>Mechanical Characterization</h3>
+
+    <p>
+      Jaw displacement was measured using pixel measurements calibrated 
+      against a physical reference scale. The final prototype achieved 
+      approximately 390 &micro;m of travel, 24.2% greater than the final 
+      FEA prediction. The measured closed gap of 490 &micro;m and total 
+      travel produced an inferred open gap of approximately 880 &micro;m. 
+      This provides approximately 177.5 &micro;m of clearance per side when 
+      the 525 &micro;m chip is centered between the jaws.
+    </p>
+
+    <p>
+      The difference between measured and simulated travel may be related 
+      to actuator preload altering the initial geometry and effective 
+      stiffness of the compliant body. Because the original FEA did not 
+      model the preload, this explanation requires additional investigation.
+    </p>
+
+    <figure class="ree-figure">
+      <div class="project-img">
+        <img src="../assets/robotic-end-effector/jaw-travel.png"
+             alt="Pixel measurements of open and closed jaw positions"
+             loading="lazy">
+      </div>
+      <figcaption>
+        Pixel-based measurement of the two jaw positions, used to calculate 
+        the 390 &micro;m measured total jaw travel.
+      </figcaption>
+    </figure>
+
+    <h3>Integrated Manipulation Trials</h3>
+
+    <p>
+      The final prototype completed 29 out of 30 chip transfers successfully, 
+      exceeding the 90% target by 6.67 percentage points. The measured jaw 
+      travel was 390 &micro;m, versus 314 &micro;m predicted through FEA, 
+      corresponding to an apparent 15.6× displacement amplification relative 
+      to the nominal piezoelectric stack stroke.
+    </p>
+
     <table class="ree-results" aria-label="Results compared with project targets">
-      <thead><tr><th scope="col">Metric</th><th scope="col">Target / Reference</th><th scope="col">Result</th></tr></thead>
+      <thead>
+        <tr>
+          <th scope="col">Metric</th>
+          <th scope="col">Target / Reference</th>
+          <th scope="col">Result</th>
+        </tr>
+      </thead>
+
       <tbody>
-        <tr><td>Placement success</td><td>≥ 90%</td><td>96.67% (29/30)</td></tr>
-        <tr><td>Total jaw travel</td><td>314 &micro;m (FEA)</td><td>390 &micro;m measured</td></tr>
-        <tr><td>Closed gap</td><td>&lt; 525 &micro;m</td><td>490 &micro;m</td></tr>
-        <tr><td>Open gap</td><td>&gt; 525 &micro;m</td><td>≈ 880 &micro;m (calculated)</td></tr>
-        <tr><td>Project cost</td><td>≤ $1,500</td><td>$1,185.67 estimated</td></tr>
+        <tr>
+          <td>Placement success</td>
+          <td>≥ 90%</td>
+          <td>96.67% (29/30)</td>
+        </tr>
+
+        <tr>
+          <td>Total jaw travel</td>
+          <td>314 &micro;m (FEA)</td>
+          <td>390 &micro;m measured</td>
+        </tr>
+
+        <tr>
+          <td>Closed gap</td>
+          <td>&lt; 525 &micro;m</td>
+          <td>490 &micro;m</td>
+        </tr>
+
+        <tr>
+          <td>Open gap</td>
+          <td>&gt; 525 &micro;m</td>
+          <td>≈ 880 &micro;m (calculated)</td>
+        </tr>
+
+        <tr>
+          <td>Project cost</td>
+          <td>≤ $1,500</td>
+          <td>$1,185.67 estimated</td>
+        </tr>
       </tbody>
     </table>
-    <p>The unsuccessful trial was attributed to initial chip misalignment within the fixture, resulting in chip fracture. The final demonstration used binary gripper actuation and predefined robot positions; the strain-based and camera-based feedback systems were characterized separately rather than used as active closed-loop controllers in the 30-trial test.</p>
+
+    <p>
+      The unsuccessful trial was attributed to initial chip misalignment 
+      within the fixture, resulting in chip fracture. The final demonstration 
+      used binary gripper actuation and predefined robot positions; the 
+      strain-based and camera-based feedback systems were characterized 
+      separately rather than used as active closed-loop controllers in 
+      the 30-trial test.
+    </p>
+
+    <h3>Budget and Project Timeline</h3>
+
+    <p>
+      The team completed the project within the allocated $1,500 budget, 
+      with an estimated final bill of materials of $1,185.67. Machining 
+      and piezoelectric actuation accounted for approximately 84% of the 
+      listed costs. The project progressed from concept selection and 
+      initial prototyping in September and October to successful motion 
+      testing in November and full chip-transfer demonstrations in December.
+    </p>
+
+    <!-- Lessons Learned -->
 
     <h2>Lessons Learned and Future Improvements</h2>
-    <p>This project taught me the importance of validating sensor measurements, calibrating electronic hardware against physical behavior, and selecting a control architecture appropriate to the actual assembly task. Future improvements include a self-aligning fixture, improved fingertip tolerances, independent strain-to-displacement and force calibration, and validated closed-loop control for configurations that require variable jaw openings or active visual correction.</p>
+
+    <p>
+      This project taught me the importance of validating sensor measurements, 
+      calibrating electronic hardware against physical behavior, and selecting 
+      a control architecture appropriate to the actual assembly task. 
+      The design demonstrated that a simpler binary-control system was 
+      sufficient for the selected fixed-fixture task, even though continuous 
+      feedback remains valuable for more demanding assembly operations.
+    </p>
+
+    <p>
+      Future improvements include a self-aligning fixture, improved fingertip 
+      manufacturing tolerances, an FEA model accounting for actuator preload, 
+      experimental fatigue and contact-force validation, independent 
+      strain-to-displacement calibration, and validated closed-loop control 
+      for configurations that require variable jaw openings or active 
+      visual correction.
+    </p>
+
+    <!-- Acknowledgements -->
 
     <h2>Acknowledgements</h2>
-    <p>This project was completed with Riddhi Chauhan, Jose Gonzalez, Advaith Maganti, and Diego Mendoza for ME 470 at the University of Illinois Urbana-Champaign, with faculty advisor Dr. Ricardo Toro Santamaria, project manager Bill Caraway, and sponsor Dr. Placid Ferreira.</p>
-    <p><a href="https://github.com/Riddhi1706/ME470_Robotics_End_Effector" target="_blank" rel="noopener noreferrer">View project source code on GitHub ↗</a></p>
+
+    <p>
+      This project was completed with Riddhi Chauhan, Jose Gonzalez, 
+      Advaith Maganti, and Diego Mendoza for ME 470 at the University of 
+      Illinois Urbana-Champaign, with faculty advisor Dr. Ricardo Toro 
+      Santamaria, project manager Bill Caraway, and sponsor Dr. Placid Ferreira.
+    </p>
+
+    <p>
+      <a href="https://github.com/Riddhi1706/ME470_Robotics_End_Effector"
+         target="_blank" rel="noopener noreferrer">
+        View project source code on GitHub ↗
+      </a>
+    </p>
+
+    <!-- Project Navigation -->
 
     <div class="project-nav-footer">
       <a href="../projects.html">← All projects</a>
       <a href="rc-car.html">Heptathlon Car →</a>
     </div>
+
   </div>
 </main>
+
+<!-- Footer -->
 
 <footer class="site-footer">
   <div class="wrap">
     <p class="footer-heading">Questions? Coffee? Let's connect!</p>
+
     <p>
       <a href="mailto:ksptl2005@gmail.com">ksptl2005@gmail.com</a> ·
-      <a href="https://linkedin.com/in/khushi-patel-2ab69a281" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://linkedin.com/in/khushi-patel-2ab69a281"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
     </p>
   </div>
 </footer>
+
 </body>
 </html>
