@@ -48,7 +48,7 @@
     <p class="project-meta">August 2026 – December 2026</p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/assembly.png" alt="CAD assembly and physical microgripper mounted on the Meca500 robot"></div>
+      <div class="project-img"><img src="../assets/assembly.png" alt="CAD assembly and physical microgripper mounted on the Meca500 robot"></div>
       <figcaption>Final assembly in CAD and the fabricated prototype integrated with the Meca500 robotic arm.</figcaption>
     </figure>
 
@@ -77,12 +77,12 @@
     <p>The interchangeable fingertips combine 3D-printed TPU attachments with patterned SU-8 contact surfaces on silicon substrates. This allows the contact geometry to be adapted for different microscale components.</p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/microgripper.png" alt="Top view of the machined aluminum microgripper, piezoelectric actuator enclosure, and detachable fingertip attachments" loading="lazy"></div>
+      <div class="project-img"><img src="../assets/microgripper.png" alt="Top view of the machined aluminum microgripper, piezoelectric actuator enclosure, and detachable fingertip attachments" loading="lazy"></div>
       <figcaption>Machined compliant gripper with piezoelectric actuator, support cage, and interchangeable tips.</figcaption>
     </figure>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/fea.png" alt="Finite element displacement and von Mises stress plots of the compliant mechanism" loading="lazy"></div>
+      <div class="project-img"><img src="../assets/fea.png" alt="Finite element displacement and von Mises stress plots of the compliant mechanism" loading="lazy"></div>
       <figcaption>Team finite element analysis of jaw displacement and von Mises stress. The final model predicted 314 &micro;m of total jaw travel.</figcaption>
     </figure>
 
@@ -93,7 +93,7 @@
     <p>Worked on the electronic control architecture using an ESP32-S3, MCP4728 digital-to-analog converter, and PDu100B voltage amplifier to drive the piezoelectric stack. The system used TCP communication to coordinate OPEN and CLOSE commands with the robot's programmed pick-and-place sequence.</p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/actuation.png" alt="Electrical architecture for controlling the piezoelectric actuator through the microcontroller, DAC, and voltage amplifier" loading="lazy"></div>
+      <div class="project-img"><img src="../assets/actuation.png" alt="Electrical architecture for controlling the piezoelectric actuator through the microcontroller, DAC, and voltage amplifier" loading="lazy"></div>
       <figcaption>Embedded actuator-drive architecture used to coordinate microgripper operation with robot movement.</figcaption>
     </figure>
 
@@ -102,12 +102,12 @@
     <p>During manual deformation testing, the circuit detected approximately 240 &micro;&epsilon;. Investigated the trade-off between noise suppression and response time by comparing acquisition and filter parameters, then developed a preliminary strain-to-displacement characterization for future closed-loop control. The calibration still requires independent displacement measurements under piezoelectric actuation.</p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/strain-gauge.png" alt="FEA strain distribution and the strain gauge bonded to the fabricated aluminum microgripper" loading="lazy"></div>
+      <div class="project-img"><img src="../assets/strain-gauge.png" alt="FEA strain distribution and the strain gauge bonded to the fabricated aluminum microgripper" loading="lazy"></div>
       <figcaption>High-strain region identified through FEA and the corresponding strain-gauge placement on the fabricated prototype.</figcaption>
     </figure>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/strain-response.png" alt="Plot comparing approximate unfiltered and reconstructed filtered strain response during manual gripper deformation" loading="lazy"></div>
+      <div class="project-img"><img src="../assets/strain-response.png" alt="Plot comparing approximate unfiltered and reconstructed filtered strain response during manual gripper deformation" loading="lazy"></div>
       <figcaption>Manual deformation test: approximate unfiltered strain and reconstructed exponential moving average, as documented in the final report.</figcaption>
     </figure>
 
@@ -116,7 +116,7 @@
     <p>Preliminary testing demonstrated slot detection and offset estimation. Because the fixed fixtures and programmed robot positions provided sufficient alignment for the final demonstration, active camera-based correction was not used in the final trials.</p>
 
     <figure class="ree-figure">
-      <div class="project-img"><img src="../assets/robotic-end-effector/vision.png" alt="Mounted camera and OpenCV camera view with the receiving slot identified by a green bounding box" loading="lazy"></div>
+      <div class="project-img"><img src="../assets/vision.png" alt="Mounted camera and OpenCV camera view with the receiving slot identified by a green bounding box" loading="lazy"></div>
       <figcaption>Preliminary slot detection using the mounted camera and OpenCV processing.</figcaption>
     </figure>
 
