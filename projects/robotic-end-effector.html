@@ -45,7 +45,7 @@
     <a href="../projects.html" class="back-link">← Projects</a>
 
     <h1>Micro-Precision Robotic End Effector</h1>
-    <p class="project-meta">August 2026 – December 2026 · ME 470: Senior Design</p>
+    <p class="project-meta">August 2026 – December 2026</p>
 
     <figure class="ree-figure">
       <div class="project-img"><img src="../assets/robotic-end-effector/assembly.png" alt="CAD assembly and physical microgripper mounted on the Meca500 robot"></div>
@@ -53,7 +53,6 @@
     </figure>
 
     <p>A piezoelectrically actuated robotic microgripper with interchangeable fingertips, developed to pick up, transfer, and precisely place delicate semiconductor microchips into narrow fixtures.</p>
-    <p class="ree-skills">Embedded Systems · Robotics · Python · OpenCV · C++ / Arduino · Digital Signal Processing · Circuit Design · Systems Integration</p>
 
     <div class="ree-metrics" aria-label="Key project results">
       <div class="ree-metric"><strong>96.67%</strong><span>Successful placements (29/30)</span></div>
@@ -71,7 +70,6 @@
       <li>Provide sufficient opening for chip pickup and release, while maintaining a closed gap smaller than the chip thickness.</li>
       <li>Integrate with the Meca500 robotic arm and support interchangeable fingertips.</li>
       <li>Investigate strain-based displacement feedback and camera-based alignment.</li>
-      <li>Remain within the $1,500 project budget.</li>
     </ul>
 
     <h2>Mechanical Design</h2>
@@ -92,7 +90,7 @@
     <p>My work focused on the electrical and software subsystems of the microgripper, including embedded actuator control, strain-gauge sensing, camera-based alignment, and integration with the Meca500 robot.</p>
 
     <h3>Piezoelectric Actuation and Robot Integration</h3>
-    <p>I worked on the electronic control architecture using an ESP32-S3, MCP4728 digital-to-analog converter, and PDu100B voltage amplifier to drive the piezoelectric stack. The system used TCP communication to coordinate OPEN and CLOSE commands with the robot's programmed pick-and-place sequence. During testing, we adjusted the nominal voltage command to achieve approximately 75 V at the actuator terminals without exceeding its rated operating voltage.</p>
+    <p>Worked on the electronic control architecture using an ESP32-S3, MCP4728 digital-to-analog converter, and PDu100B voltage amplifier to drive the piezoelectric stack. The system used TCP communication to coordinate OPEN and CLOSE commands with the robot's programmed pick-and-place sequence.</p>
 
     <figure class="ree-figure">
       <div class="project-img"><img src="../assets/robotic-end-effector/actuation.png" alt="Electrical architecture for controlling the piezoelectric actuator through the microcontroller, DAC, and voltage amplifier" loading="lazy"></div>
@@ -100,8 +98,8 @@
     </figure>
 
     <h3>Strain-Gauge Sensing and Signal Processing</h3>
-    <p>I developed a quarter-bridge Wheatstone circuit using a 350 &Omega; strain gauge, precision resistors, and a NAU7802 24-bit ADC to measure deformation near the compliant mechanism's flexures. The microcontroller firmware performed baseline correction, conversion to microstrain, sample averaging, and exponential moving average filtering.</p>
-    <p>During manual deformation testing, the circuit detected approximately 240 &micro;&epsilon;. I investigated the trade-off between noise suppression and response time by comparing acquisition and filter parameters, then developed a preliminary strain-to-displacement characterization for future closed-loop control. The calibration still requires independent displacement measurements under piezoelectric actuation.</p>
+    <p>Developed a quarter-bridge Wheatstone circuit using a 350 &Omega; strain gauge, precision resistors, and a NAU7802 24-bit ADC to measure deformation near the compliant mechanism's flexures. The microcontroller firmware performed baseline correction, conversion to microstrain, sample averaging, and exponential moving average filtering.</p>
+    <p>During manual deformation testing, the circuit detected approximately 240 &micro;&epsilon;. Investigated the trade-off between noise suppression and response time by comparing acquisition and filter parameters, then developed a preliminary strain-to-displacement characterization for future closed-loop control. The calibration still requires independent displacement measurements under piezoelectric actuation.</p>
 
     <figure class="ree-figure">
       <div class="project-img"><img src="../assets/robotic-end-effector/strain-gauge.png" alt="FEA strain distribution and the strain gauge bonded to the fabricated aluminum microgripper" loading="lazy"></div>
@@ -114,7 +112,7 @@
     </figure>
 
     <h3>Computer Vision and Alignment</h3>
-    <p>I developed a local vision system using the XIAO ESP32-S3 Sense camera and Python/OpenCV. The camera streamed images wirelessly to a PC, where image processing identified the receiving slot and estimated its horizontal and vertical offsets. I also investigated pixel-to-robot coordinate calibration to translate image displacement into physical correction commands.</p>
+    <p>Developed a local vision system using the XIAO ESP32-S3 Sense camera and Python/OpenCV. The camera streamed images wirelessly to a PC, where image processing identified the receiving slot and estimated its horizontal and vertical offsets. Researched on pixel-to-robot coordinate calibration to translate image displacement into physical correction commands.</p>
     <p>Preliminary testing demonstrated slot detection and offset estimation. Because the fixed fixtures and programmed robot positions provided sufficient alignment for the final demonstration, active camera-based correction was not used in the final trials.</p>
 
     <figure class="ree-figure">
@@ -141,7 +139,6 @@
 
     <h2>Acknowledgements</h2>
     <p>This project was completed with Riddhi Chauhan, Jose Gonzalez, Advaith Maganti, and Diego Mendoza for ME 470 at the University of Illinois Urbana-Champaign, with faculty advisor Dr. Ricardo Toro Santamaria, project manager Bill Caraway, and sponsor Dr. Placid Ferreira.</p>
-    <p><a href="https://github.com/Riddhi1706/ME470_Robotics_End_Effector" target="_blank" rel="noopener noreferrer">View project source code on GitHub ↗</a></p>
 
     <div class="project-nav-footer">
       <a href="../projects.html">← All projects</a>
