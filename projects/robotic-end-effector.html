@@ -52,7 +52,7 @@
       <figcaption>Final assembly in CAD and the fabricated prototype integrated with the Meca500 robotic arm.</figcaption>
     </figure>
 
-    <p>A piezoelectrically actuated robotic microgripper with interchangeable fingertips, developed to pick up, transfer, and precisely place delicate semiconductor microchips into narrow fixtures.</p>
+    <p>A piezoelectrically actuated robotic microgripper with interchangeable fingertips, developed to pick up, transfer, and place delicate microchips into narrow slots.</p>
 
     <div class="ree-metrics" aria-label="Key project results">
       <div class="ree-metric"><strong>96.67%</strong><span>Successful placements (29/30)</span></div>
@@ -61,8 +61,8 @@
     </div>
 
     <h2>Project Overview</h2>
-    <p>For ME 470: Senior Design, my team worked with the Center of Networked Intelligent Components and Environments at the University of Illinois Urbana-Champaign to develop a micro-precision robotic end effector for the Meca500 robot. Our objective was to manipulate a 525 &micro;m-thick silicon MEMS chip and insert it into a 725 &micro;m-wide slot without dropping or visibly damaging the chip.</p>
-    <p>The challenge involved combining a compact compliant mechanism, precision actuation, sensing, and robotic integration while accounting for the narrow insertion clearance and fragile material.</p>
+    <p>For ME 470: Senior Design, my team worked with the Center of Networked Intelligent Components and Environments at the University of Illinois Urbana-Champaign to develop a micro-precision robotic end effector for the Meca500 robot. Our objective was to manipulate a 525 &micro;m-thick silicon MEMS chip and insert it into a 725 &micro;m-wide slot without dropping or damaging the chip.</p>
+    <p>The challenge had us combining a compact compliant mechanism, precision actuation, sensing, and robotic integration while accounting for the narrow insertion clearance and fragile material.</p>
 
     <h2>Design Requirements</h2>
     <ul class="plain">
@@ -73,7 +73,7 @@
     </ul>
 
     <h2>Mechanical Design</h2>
-    <p>Our team selected a normally closed, two-stage lever-amplified compliant microgripper, manufactured from 6061-T6 aluminum using wire EDM. A piezoelectric stack with a nominal 25 &micro;m stroke elastically opens the jaws through flexure hinges. Removing voltage closes the jaws, allowing the chip to remain secured during transfer without continuous actuator excitation.</p>
+    <p>Our team selected a normally closed, two-stage lever-amplified compliant microgripper, manufactured from 6061-T6 aluminum using wire EDM. A piezoelectric stack with a nominal 25 &micro;m stroke elastically opens the jaws through flexure hinges. Removing voltage closes the jaws, allowing the chip to remain secured during transfer without continuous actuation.</p>
     <p>The interchangeable fingertips combine 3D-printed TPU attachments with patterned SU-8 contact surfaces on silicon substrates. This allows the contact geometry to be adapted for different microscale components.</p>
 
     <figure class="ree-figure">
@@ -134,8 +134,8 @@
     </table>
     <p>The unsuccessful trial was attributed to initial chip misalignment within the fixture, resulting in chip fracture. The final demonstration used binary gripper actuation and predefined robot positions; the strain-based and camera-based feedback systems were characterized separately rather than used as active closed-loop controllers in the 30-trial test.</p>
 
-    <h2>Lessons Learned and Future Improvements</h2>
-    <p>This project taught me the importance of validating sensor measurements, calibrating electronic hardware against physical behavior, and selecting a control architecture appropriate to the actual assembly task. Future improvements include a self-aligning fixture, improved fingertip tolerances, independent strain-to-displacement and force calibration, and validated closed-loop control for configurations that require variable jaw openings or active visual correction.</p>
+    <h2>Future Improvements</h2>
+    <p>Future improvements include a self-aligning fixture, improved fingertip tolerances, independent strain-to-displacement and force calibration, and validated closed-loop control for configurations that require variable jaw openings or active visual correction.</p>
 
     <h2>Acknowledgements</h2>
     <p>This project was completed with Riddhi Chauhan, Jose Gonzalez, Advaith Maganti, and Diego Mendoza for ME 470 at the University of Illinois Urbana-Champaign, with faculty advisor Dr. Ricardo Toro Santamaria, project manager Bill Caraway, and sponsor Dr. Placid Ferreira.</p>
